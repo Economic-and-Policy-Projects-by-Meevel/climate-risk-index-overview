@@ -6,12 +6,6 @@ An ongoing NLP project that builds a Climate Risk Index using BERT-based text cl
 The full codebase, notebooks, and working paper for the ** Climate Risk Index**  
 are stored in a **private repository**.
 
-Access is restricted to:
-
-- enterprise/work email IDs  
-- academic (.edu / research institute) emails  
-- collaborators working on macro forecasting or policy research
-
 If you would like access, please send a request with your **full name, institution, and purpose** to:
 
 📩 **meeveldj@gmail.com**
